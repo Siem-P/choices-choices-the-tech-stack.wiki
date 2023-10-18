@@ -3,10 +3,11 @@
 
 ## 🔃 Development Life Cycle
 
-[🔍 Analysis](./Analyse)  
-[🎨 Design](./design)  
-[🏗️ Build](./build)  
-[🌍 Integration](./integration)
+[🔍 Analysis](./Analyse)
+    * ./Analyse/#tech-stack
+[🎨 Design](./Ontwerpen)  
+[🏗️ Build](./Bouwen)  
+[🌍 Integration](./Integratie)
 
 ## 👥 Team
  

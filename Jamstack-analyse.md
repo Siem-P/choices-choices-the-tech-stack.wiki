@@ -2,9 +2,7 @@
 
 ## Gridsome - Framework (build with Vue.js & GraphQL)
 
-[Introductie van Jamstack - Directus](https://jamstack.org/headless-cms/directus/)
 
-[Introductie van Directus](https://docs.directus.io/getting-started/introduction.html)
 
 [Introductie](https://gridsome.org/docs/) - Gridsome
 
@@ -21,3 +19,7 @@
 
 
 ## Directus - CMS (API driven)
+
+[Introductie van Jamstack - Directus](https://jamstack.org/headless-cms/directus/)
+
+[Introductie van Directus](https://docs.directus.io/getting-started/introduction.html)

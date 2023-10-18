@@ -2,8 +2,8 @@
 [🏠 Start](./home)  
 
 ## 🔃 Development Life Cycle
-
-[🔍 Analysis](./Analyse)
+ 
+[🔍 Analysis](./Analyse)<br>
 [🎨 Design](./Ontwerpen)  
 [🏗️ Build](./Bouwen)  
 [🌍 Integration](./Integratie)

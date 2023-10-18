@@ -2,7 +2,6 @@
 
 ## Gridsome - Framework (build with Vue.js & GraphQL)
 
-## Directus - CMS (API driven)
 
 [Introductie](https://gridsome.org/docs/) - Gridsome
 
@@ -16,3 +15,6 @@
 
 [Pre-rendered HTML](https://gridsome.org/docs/fast-by-default/#pre-rendered-html)
 
+
+
+## Directus - CMS (API driven)

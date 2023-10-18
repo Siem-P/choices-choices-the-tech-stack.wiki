@@ -23,3 +23,17 @@
 [Introductie van Jamstack - Directus](https://jamstack.org/headless-cms/directus/)
 
 [Introductie van Directus](https://docs.directus.io/getting-started/introduction.html)
+
+## Mijn keuze voor deze stack
+
+
+## Tech-stack
+
+Voor deze opdracht heb ik de volgende tech-stack gekozen:
+* Gridsome (**Vue.js Framework**)
+* Directus (**CMS**)
+   * Docker - Voor het lokaal runnen van dit project.
+
+## Scalability
+
+## Team Expertise

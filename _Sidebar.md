@@ -4,7 +4,6 @@
 ## 🔃 Development Life Cycle
 
 [🔍 Analysis](./Analyse)
-    * [Tech-Stack](./Analyse/#tech-stack)
 [🎨 Design](./Ontwerpen)  
 [🏗️ Build](./Bouwen)  
 [🌍 Integration](./Integratie)

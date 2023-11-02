@@ -24,15 +24,20 @@
 
 [Introductie van Directus](https://docs.directus.io/getting-started/introduction.html)
 
-## Mijn keuze voor deze stack
-
-
-## Tech-stack
-
 Voor deze opdracht heb ik de volgende tech-stack gekozen:
 * Gridsome (**Vue.js Framework**)
 * Directus (**CMS**)
    * Docker - Voor het lokaal runnen van dit project.
+
+
+## Mijn keuze voor deze stack
+
+Mijn keuze voor deze stack staat in verbinding met de doelgroep. Uiteindelijk is dit ook een onderzoek om er achter te komen of dit goed voor de opdrachtgever & eindgebruiker werkt.
+
+Als Framework heb ik Gridsome gekozen, een framework gebouwd op Vue.js. Gridsome is een site-generator die fast-by-default websites maakt. 
+
+## Tech-stack
+
 
 ## Scalability
 
